@@ -1,6 +1,8 @@
-# Receipt Scanner
+# TaxTrail
 
-Receipt Scanner is a full-stack application that converts receipt images into structured financial data using OCR, then presents insights through history views and dashboards.
+**Scan receipts, keep the trail.**
+
+TaxTrail is a Canadian receipt scanner and expense extraction system: it converts receipt photos into structured financial data (line items, HST/GST/PST, totals) with per-field confidence and arithmetic validation, then presents insights through history views and dashboards. Built for Canadian formats, CAD and tax reporting.
 
 ---
 
@@ -11,7 +13,7 @@ Receipt Scanner helps users manage expenses by turning unstructured receipt phot
 ### What it does
 - Authenticates users and protects personal data routes
 - Uploads receipt images for OCR processing
-- Extracts key fields (store, amount, date)
+- Extracts structured fields (store, date, line items, subtotal, HST/GST/PST, total, payment method) with per-field confidence
 - Lets users review/edit extracted data
 - Stores receipts in PostgreSQL
 - Displays spending history and analytics dashboards
