@@ -15,6 +15,7 @@ COPY requirements-ocr.txt ./
 RUN pip install --no-cache-dir -r requirements-ocr.txt
 
 COPY ocr_service.py ./
+COPY extraction ./extraction
 RUN useradd -m appuser && chown -R appuser:appuser /app
 
 USER appuser

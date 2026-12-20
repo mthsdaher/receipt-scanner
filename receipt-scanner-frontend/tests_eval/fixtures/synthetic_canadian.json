@@ -1,0 +1,1608 @@
+[
+ {
+  "id": "synthetic-ca-01",
+  "source": "synthetic-canadian",
+  "lines": [
+   "MAPLE MART GROCERY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-04-08 14:32",
+   "CHEDDAR 400G 7.29",
+   "RICE 2KG 7.49",
+   "SUBTOTAL 14.78",
+   "HST 13% 1.92",
+   "TOTAL 16.70",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Maple Mart Grocery",
+   "date": "2026-04-08",
+   "subtotal": 14.78,
+   "hst": 1.92,
+   "total": 16.7,
+   "items": [
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-02",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-01-01 14:32",
+   "NOTEBOOK A5 5.49",
+   "SHAMPOO 355ML 8.49",
+   "SUBTOTAL 13.98",
+   "HST 13% 1.82",
+   "TOTAL 15.80",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-01-01",
+   "subtotal": 13.98,
+   "hst": 1.82,
+   "total": 15.8,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-03",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-08-19 14:32",
+   "NOTEBOOK A5 5.49",
+   "MILK 2% 4L 6.49",
+   "AA BATTERIES 8PK 12.99",
+   "2 x 18.99",
+   "CHICKEN BREAST KG 37.98",
+   "SHAMPOO 355ML 8.49",
+   "EGGS 12CT 4.29",
+   "SUBTOTAL 75.73",
+   "HST 13% 9.84",
+   "TOTAL 85.57",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-08-19",
+   "subtotal": 75.73,
+   "hst": 9.84,
+   "total": 85.57,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 1,
+     "unit_price": 6.49,
+     "line_total": 6.49
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 1,
+     "unit_price": 12.99,
+     "line_total": 12.99
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 2,
+     "unit_price": 18.99,
+     "line_total": 37.98
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    },
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-04",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-07-04 14:32",
+   "COFFEE BEANS 340G 13.99",
+   "EGGS 12CT 4.29",
+   "3 x 5.99",
+   "ORANGE JUICE 1.75L 17.97",
+   "SUBTOTAL 36.25",
+   "HST 13% 4.71",
+   "TOTAL 40.96",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-07-04",
+   "subtotal": 36.25,
+   "hst": 4.71,
+   "total": 40.96,
+   "items": [
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 3,
+     "unit_price": 5.99,
+     "line_total": 17.97
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-05",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-09-04 14:32",
+   "2 x 7.29",
+   "CHEDDAR 400G 14.58",
+   "TOOTHPASTE 4.99",
+   "SUBTOTAL 19.57",
+   "HST 13% 2.54",
+   "TOTAL 22.11",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-09-04",
+   "subtotal": 19.57,
+   "hst": 2.54,
+   "total": 22.11,
+   "items": [
+    {
+     "description": "Cheddar 400G",
+     "quantity": 2,
+     "unit_price": 7.29,
+     "line_total": 14.58
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-06",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-12-03 14:32",
+   "ORANGE JUICE 1.75L 5.99",
+   "NOTEBOOK A5 5.49",
+   "COFFEE BEANS 340G 13.99",
+   "CHICKEN BREAST KG 18.99",
+   "SUBTOTAL 44.46",
+   "HST 13% 5.78",
+   "TOTAL 50.24",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-12-03",
+   "subtotal": 44.46,
+   "hst": 5.78,
+   "total": 50.24,
+   "items": [
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    },
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-07",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-08-21 14:32",
+   "SHAMPOO 355ML 8.49",
+   "RICE 2KG 7.49",
+   "SUBTOTAL 15.98",
+   "HST 13% 2.08",
+   "TOTAL 18.06",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-08-21",
+   "subtotal": 15.98,
+   "hst": 2.08,
+   "total": 18.06,
+   "items": [
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-08",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-10-21 14:32",
+   "CHICKEN BREAST KG 18.99",
+   "3 x 5.99",
+   "ORANGE JUICE 1.75L 17.97",
+   "RICE 2KG 7.49",
+   "EGGS 12CT 4.29",
+   "SUBTOTAL 48.74",
+   "HST 13% 6.34",
+   "TOTAL 55.08",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-10-21",
+   "subtotal": 48.74,
+   "hst": 6.34,
+   "total": 55.08,
+   "items": [
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 3,
+     "unit_price": 5.99,
+     "line_total": 17.97
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-09",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-01-08 14:32",
+   "RICE 2KG 7.49",
+   "ORANGE JUICE 1.75L 5.99",
+   "2 x 12.99",
+   "AA BATTERIES 8PK 25.98",
+   "CHICKEN BREAST KG 18.99",
+   "COFFEE BEANS 340G 13.99",
+   "SUBTOTAL 72.44",
+   "HST 13% 9.42",
+   "TOTAL 81.86",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-01-08",
+   "subtotal": 72.44,
+   "hst": 9.42,
+   "total": 81.86,
+   "items": [
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 2,
+     "unit_price": 12.99,
+     "line_total": 25.98
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-10",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-08-05 14:32",
+   "CHEDDAR 400G 7.29",
+   "COFFEE BEANS 340G 13.99",
+   "CHICKEN BREAST KG 18.99",
+   "3 x 4.99",
+   "TOOTHPASTE 14.97",
+   "3 x 8.49",
+   "SHAMPOO 355ML 25.47",
+   "ORANGE JUICE 1.75L 5.99",
+   "SUBTOTAL 86.70",
+   "HST 13% 11.27",
+   "TOTAL 97.97",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-08-05",
+   "subtotal": 86.7,
+   "hst": 11.27,
+   "total": 97.97,
+   "items": [
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 3,
+     "unit_price": 4.99,
+     "line_total": 14.97
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 3,
+     "unit_price": 8.49,
+     "line_total": 25.47
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-11",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-09-16 14:32",
+   "NOTEBOOK A5 5.49",
+   "SHAMPOO 355ML 8.49",
+   "COFFEE BEANS 340G 13.99",
+   "CHICKEN BREAST KG 18.99",
+   "BREAD WHOLE WHEAT 3.79",
+   "SUBTOTAL 50.75",
+   "HST 13% 6.60",
+   "TOTAL 57.35",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-09-16",
+   "subtotal": 50.75,
+   "hst": 6.6,
+   "total": 57.35,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Bread Whole Wheat",
+     "quantity": 1,
+     "unit_price": 3.79,
+     "line_total": 3.79
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-12",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-01-22 14:32",
+   "EGGS 12CT 4.29",
+   "3 x 8.49",
+   "SHAMPOO 355ML 25.47",
+   "ORANGE JUICE 1.75L 5.99",
+   "TOOTHPASTE 4.99",
+   "RICE 2KG 7.49",
+   "AA BATTERIES 8PK 12.99",
+   "SUBTOTAL 61.22",
+   "HST 13% 7.96",
+   "TOTAL 69.18",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-01-22",
+   "subtotal": 61.22,
+   "hst": 7.96,
+   "total": 69.18,
+   "items": [
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 3,
+     "unit_price": 8.49,
+     "line_total": 25.47
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 1,
+     "unit_price": 12.99,
+     "line_total": 12.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-13",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-09-25 14:32",
+   "TOOTHPASTE 4.99",
+   "3 x 6.49",
+   "MILK 2% 4L 19.47",
+   "RICE 2KG 7.49",
+   "SUBTOTAL 31.95",
+   "HST 13% 4.15",
+   "TOTAL 36.10",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-09-25",
+   "subtotal": 31.95,
+   "hst": 4.15,
+   "total": 36.1,
+   "items": [
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    },
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 3,
+     "unit_price": 6.49,
+     "line_total": 19.47
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-14",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-09-01 14:32",
+   "3 x 5.49",
+   "NOTEBOOK A5 16.47",
+   "CHICKEN BREAST KG 18.99",
+   "2 x 3.79",
+   "BREAD WHOLE WHEAT 7.58",
+   "COFFEE BEANS 340G 13.99",
+   "CHEDDAR 400G 7.29",
+   "RICE 2KG 7.49",
+   "SUBTOTAL 71.81",
+   "HST 13% 9.34",
+   "TOTAL 81.15",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-09-01",
+   "subtotal": 71.81,
+   "hst": 9.34,
+   "total": 81.15,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 3,
+     "unit_price": 5.49,
+     "line_total": 16.47
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Bread Whole Wheat",
+     "quantity": 2,
+     "unit_price": 3.79,
+     "line_total": 7.58
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-15",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-02-03 14:32",
+   "2 x 6.49",
+   "MILK 2% 4L 12.98",
+   "CHICKEN BREAST KG 18.99",
+   "3 x 5.49",
+   "NOTEBOOK A5 16.47",
+   "SUBTOTAL 48.44",
+   "HST 13% 6.30",
+   "TOTAL 54.74",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-02-03",
+   "subtotal": 48.44,
+   "hst": 6.3,
+   "total": 54.74,
+   "items": [
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 2,
+     "unit_price": 6.49,
+     "line_total": 12.98
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Notebook A5",
+     "quantity": 3,
+     "unit_price": 5.49,
+     "line_total": 16.47
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-16",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-03-09 14:32",
+   "3 x 5.99",
+   "ORANGE JUICE 1.75L 17.97",
+   "3 x 4.99",
+   "TOOTHPASTE 14.97",
+   "2 x 12.99",
+   "AA BATTERIES 8PK 25.98",
+   "SUBTOTAL 58.92",
+   "HST 13% 7.66",
+   "TOTAL 66.58",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-03-09",
+   "subtotal": 58.92,
+   "hst": 7.66,
+   "total": 66.58,
+   "items": [
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 3,
+     "unit_price": 5.99,
+     "line_total": 17.97
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 3,
+     "unit_price": 4.99,
+     "line_total": 14.97
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 2,
+     "unit_price": 12.99,
+     "line_total": 25.98
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-17",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-09-15 14:32",
+   "CHEDDAR 400G 7.29",
+   "CHICKEN BREAST KG 18.99",
+   "RICE 2KG 7.49",
+   "SHAMPOO 355ML 8.49",
+   "COFFEE BEANS 340G 13.99",
+   "ORANGE JUICE 1.75L 5.99",
+   "SUBTOTAL 62.24",
+   "HST 13% 8.09",
+   "TOTAL 70.33",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-09-15",
+   "subtotal": 62.24,
+   "hst": 8.09,
+   "total": 70.33,
+   "items": [
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 1,
+     "unit_price": 13.99,
+     "line_total": 13.99
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-18",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-11-02 14:32",
+   "CHICKEN BREAST KG 18.99",
+   "NOTEBOOK A5 5.49",
+   "CHEDDAR 400G 7.29",
+   "MILK 2% 4L 6.49",
+   "EGGS 12CT 4.29",
+   "3 x 13.99",
+   "COFFEE BEANS 340G 41.97",
+   "SUBTOTAL 84.52",
+   "HST 13% 10.99",
+   "TOTAL 95.51",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-11-02",
+   "subtotal": 84.52,
+   "hst": 10.99,
+   "total": 95.51,
+   "items": [
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    },
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 1,
+     "unit_price": 6.49,
+     "line_total": 6.49
+    },
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 3,
+     "unit_price": 13.99,
+     "line_total": 41.97
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-19",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-03-24 14:32",
+   "3 x 5.99",
+   "ORANGE JUICE 1.75L 17.97",
+   "3 x 4.99",
+   "TOOTHPASTE 14.97",
+   "2 x 18.99",
+   "CHICKEN BREAST KG 37.98",
+   "AA BATTERIES 8PK 12.99",
+   "SUBTOTAL 83.91",
+   "HST 13% 10.91",
+   "TOTAL 94.82",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-03-24",
+   "subtotal": 83.91,
+   "hst": 10.91,
+   "total": 94.82,
+   "items": [
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 3,
+     "unit_price": 5.99,
+     "line_total": 17.97
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 3,
+     "unit_price": 4.99,
+     "line_total": 14.97
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 2,
+     "unit_price": 18.99,
+     "line_total": 37.98
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 1,
+     "unit_price": 12.99,
+     "line_total": 12.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-20",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-07-14 14:32",
+   "2 x 18.99",
+   "CHICKEN BREAST KG 37.98",
+   "EGGS 12CT 4.29",
+   "ORANGE JUICE 1.75L 5.99",
+   "SHAMPOO 355ML 8.49",
+   "2 x 13.99",
+   "COFFEE BEANS 340G 27.98",
+   "SUBTOTAL 84.73",
+   "HST 13% 11.01",
+   "TOTAL 95.74",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-07-14",
+   "subtotal": 84.73,
+   "hst": 11.01,
+   "total": 95.74,
+   "items": [
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 2,
+     "unit_price": 18.99,
+     "line_total": 37.98
+    },
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    },
+    {
+     "description": "Orange Juice 1.75L",
+     "quantity": 1,
+     "unit_price": 5.99,
+     "line_total": 5.99
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 1,
+     "unit_price": 8.49,
+     "line_total": 8.49
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 2,
+     "unit_price": 13.99,
+     "line_total": 27.98
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-21",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-04-18 14:32",
+   "2 x 18.99",
+   "CHICKEN BREAST KG 37.98",
+   "CHEDDAR 400G 7.29",
+   "SUBTOTAL 45.27",
+   "HST 13% 5.89",
+   "TOTAL 51.16",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-04-18",
+   "subtotal": 45.27,
+   "hst": 5.89,
+   "total": 51.16,
+   "items": [
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 2,
+     "unit_price": 18.99,
+     "line_total": 37.98
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 1,
+     "unit_price": 7.29,
+     "line_total": 7.29
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-22",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-02-15 14:32",
+   "3 x 7.49",
+   "RICE 2KG 22.47",
+   "TOOTHPASTE 4.99",
+   "CHICKEN BREAST KG 18.99",
+   "SUBTOTAL 46.45",
+   "HST 13% 6.04",
+   "TOTAL 52.49",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-02-15",
+   "subtotal": 46.45,
+   "hst": 6.04,
+   "total": 52.49,
+   "items": [
+    {
+     "description": "Rice 2Kg",
+     "quantity": 3,
+     "unit_price": 7.49,
+     "line_total": 22.47
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-23",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-03-14 14:32",
+   "2 x 4.29",
+   "EGGS 12CT 8.58",
+   "2 x 18.99",
+   "CHICKEN BREAST KG 37.98",
+   "SUBTOTAL 46.56",
+   "HST 13% 6.05",
+   "TOTAL 52.61",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-03-14",
+   "subtotal": 46.56,
+   "hst": 6.05,
+   "total": 52.61,
+   "items": [
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 2,
+     "unit_price": 4.29,
+     "line_total": 8.58
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 2,
+     "unit_price": 18.99,
+     "line_total": 37.98
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-24",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-05-26 14:32",
+   "2 x 6.49",
+   "MILK 2% 4L 12.98",
+   "BREAD WHOLE WHEAT 3.79",
+   "2 x 8.49",
+   "SHAMPOO 355ML 16.98",
+   "3 x 7.29",
+   "CHEDDAR 400G 21.87",
+   "2 x 5.49",
+   "NOTEBOOK A5 10.98",
+   "SUBTOTAL 66.60",
+   "HST 13% 8.66",
+   "TOTAL 75.26",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-05-26",
+   "subtotal": 66.6,
+   "hst": 8.66,
+   "total": 75.26,
+   "items": [
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 2,
+     "unit_price": 6.49,
+     "line_total": 12.98
+    },
+    {
+     "description": "Bread Whole Wheat",
+     "quantity": 1,
+     "unit_price": 3.79,
+     "line_total": 3.79
+    },
+    {
+     "description": "Shampoo 355Ml",
+     "quantity": 2,
+     "unit_price": 8.49,
+     "line_total": 16.98
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 3,
+     "unit_price": 7.29,
+     "line_total": 21.87
+    },
+    {
+     "description": "Notebook A5",
+     "quantity": 2,
+     "unit_price": 5.49,
+     "line_total": 10.98
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-25",
+  "source": "synthetic-canadian",
+  "lines": [
+   "NORTHERN PHARMACY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-10-24 14:32",
+   "3 x 7.49",
+   "RICE 2KG 22.47",
+   "CHICKEN BREAST KG 18.99",
+   "MILK 2% 4L 6.49",
+   "SUBTOTAL 47.95",
+   "HST 13% 6.23",
+   "TOTAL 54.18",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Northern Pharmacy",
+   "date": "2026-10-24",
+   "subtotal": 47.95,
+   "hst": 6.23,
+   "total": 54.18,
+   "items": [
+    {
+     "description": "Rice 2Kg",
+     "quantity": 3,
+     "unit_price": 7.49,
+     "line_total": 22.47
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 1,
+     "unit_price": 6.49,
+     "line_total": 6.49
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-26",
+  "source": "synthetic-canadian",
+  "lines": [
+   "MAPLE MART GROCERY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-09-28 14:32",
+   "3 x 5.49",
+   "NOTEBOOK A5 16.47",
+   "TOOTHPASTE 4.99",
+   "SUBTOTAL 21.46",
+   "HST 13% 2.79",
+   "TOTAL 24.25",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Maple Mart Grocery",
+   "date": "2026-09-28",
+   "subtotal": 21.46,
+   "hst": 2.79,
+   "total": 24.25,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 3,
+     "unit_price": 5.49,
+     "line_total": 16.47
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-27",
+  "source": "synthetic-canadian",
+  "lines": [
+   "MAPLE MART GROCERY",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-02-19 14:32",
+   "EGGS 12CT 4.29",
+   "3 x 3.79",
+   "BREAD WHOLE WHEAT 11.37",
+   "3 x 7.29",
+   "CHEDDAR 400G 21.87",
+   "NOTEBOOK A5 5.49",
+   "3 x 18.99",
+   "CHICKEN BREAST KG 56.97",
+   "TOOTHPASTE 4.99",
+   "SUBTOTAL 104.98",
+   "HST 13% 13.65",
+   "TOTAL 118.63",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Maple Mart Grocery",
+   "date": "2026-02-19",
+   "subtotal": 104.98,
+   "hst": 13.65,
+   "total": 118.63,
+   "items": [
+    {
+     "description": "Eggs 12Ct",
+     "quantity": 1,
+     "unit_price": 4.29,
+     "line_total": 4.29
+    },
+    {
+     "description": "Bread Whole Wheat",
+     "quantity": 3,
+     "unit_price": 3.79,
+     "line_total": 11.37
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 3,
+     "unit_price": 7.29,
+     "line_total": 21.87
+    },
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 3,
+     "unit_price": 18.99,
+     "line_total": 56.97
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-28",
+  "source": "synthetic-canadian",
+  "lines": [
+   "LAKEVIEW CAFE",
+   "123 YONGE ST",
+   "Toronto ON",
+   "2026-12-11 14:32",
+   "NOTEBOOK A5 5.49",
+   "AA BATTERIES 8PK 12.99",
+   "2 x 13.99",
+   "COFFEE BEANS 340G 27.98",
+   "RICE 2KG 7.49",
+   "CHICKEN BREAST KG 18.99",
+   "2 x 7.29",
+   "CHEDDAR 400G 14.58",
+   "SUBTOTAL 87.52",
+   "HST 13% 11.38",
+   "TOTAL 98.90",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Lakeview Cafe",
+   "date": "2026-12-11",
+   "subtotal": 87.52,
+   "hst": 11.38,
+   "total": 98.9,
+   "items": [
+    {
+     "description": "Notebook A5",
+     "quantity": 1,
+     "unit_price": 5.49,
+     "line_total": 5.49
+    },
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 1,
+     "unit_price": 12.99,
+     "line_total": 12.99
+    },
+    {
+     "description": "Coffee Beans 340G",
+     "quantity": 2,
+     "unit_price": 13.99,
+     "line_total": 27.98
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Chicken Breast Kg",
+     "quantity": 1,
+     "unit_price": 18.99,
+     "line_total": 18.99
+    },
+    {
+     "description": "Cheddar 400G",
+     "quantity": 2,
+     "unit_price": 7.29,
+     "line_total": 14.58
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-29",
+  "source": "synthetic-canadian",
+  "lines": [
+   "TIMBERLINE HARDWARE",
+   "123 YONGE ST",
+   "Mississauga ON",
+   "2026-10-19 14:32",
+   "MILK 2% 4L 6.49",
+   "TOOTHPASTE 4.99",
+   "SUBTOTAL 11.48",
+   "HST 13% 1.49",
+   "TOTAL 12.97",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Timberline Hardware",
+   "date": "2026-10-19",
+   "subtotal": 11.48,
+   "hst": 1.49,
+   "total": 12.97,
+   "items": [
+    {
+     "description": "Milk 2% 4L",
+     "quantity": 1,
+     "unit_price": 6.49,
+     "line_total": 6.49
+    },
+    {
+     "description": "Toothpaste",
+     "quantity": 1,
+     "unit_price": 4.99,
+     "line_total": 4.99
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ },
+ {
+  "id": "synthetic-ca-30",
+  "source": "synthetic-canadian",
+  "lines": [
+   "PRAIRIE FRESH FOODS",
+   "123 YONGE ST",
+   "Brampton ON",
+   "2026-06-03 14:32",
+   "AA BATTERIES 8PK 12.99",
+   "RICE 2KG 7.49",
+   "BREAD WHOLE WHEAT 3.79",
+   "SUBTOTAL 24.27",
+   "HST 13% 3.16",
+   "TOTAL 27.43",
+   "VISA ****1234",
+   "THANK YOU"
+  ],
+  "expected": {
+   "store": "Prairie Fresh Foods",
+   "date": "2026-06-03",
+   "subtotal": 24.27,
+   "hst": 3.16,
+   "total": 27.43,
+   "items": [
+    {
+     "description": "Aa Batteries 8Pk",
+     "quantity": 1,
+     "unit_price": 12.99,
+     "line_total": 12.99
+    },
+    {
+     "description": "Rice 2Kg",
+     "quantity": 1,
+     "unit_price": 7.49,
+     "line_total": 7.49
+    },
+    {
+     "description": "Bread Whole Wheat",
+     "quantity": 1,
+     "unit_price": 3.79,
+     "line_total": 3.79
+    }
+   ],
+   "payment_method": "Visa ****1234"
+  }
+ }
+]

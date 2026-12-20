@@ -1,6 +1,8 @@
-fastapi
-uvicorn[standard]
-paddlepaddle
-paddleocr
-pillow
-python-multipart
+# TaxTrail OCR service: pinned for reproducible demo builds.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.32.0
+pillow==13.0.0
+numpy==2.5.5
+python-multipart==0.0.20
